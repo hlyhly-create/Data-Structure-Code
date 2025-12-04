@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1762313459 source:d:\ccode\conductone\main.cpp
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
